@@ -17,7 +17,7 @@ projects:
   - name: vpc/xyzd_apnortheast2
     dir: terraform/vpc/xyzd_apnortheast2
     workspace: default
-    terraform_version: 1.5.7
+    terraform_version: 1.15.9
     autoplan:
       when_modified: [
          "*.tf",
